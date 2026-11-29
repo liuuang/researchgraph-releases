@@ -150,3 +150,8 @@ All 596 unit tests, the build, and localization checks passed, along with 2/2 si
 - Connection mode is available in Edit. Switching to Read exits connection mode and cancels its drag preview and pending relation dialog. The button and right-drag gesture both respect this restriction.
 
 All 596 unit tests, the build, and localization checks passed, along with 6/6 regression checks in isolated Zotero.
+
+### v0.0.47
+
+- Label the directory's sort and filter controls. The relation mode and relation type dropdowns sit together.
+- Keep node and relation filters available in Flat and Overview, with shared settings across graph views.
