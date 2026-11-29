@@ -155,3 +155,10 @@ All 596 unit tests, the build, and localization checks passed, along with 6/6 re
 
 - Label the directory's sort and filter controls. The relation mode and relation type dropdowns sit together.
 - Keep node and relation filters available in Flat and Overview, with shared settings across graph views.
+
+### v0.0.48
+
+- Customize context menu and dialog letter keys in Settings → Plugins → Quick actions. Reorder node and relation options to change their number keys. Press Enter to confirm dialogs and use Back to restore focus to the previous menu.
+- A blue line marks the drop position while sorting, and rows move on drop. In the directory, the line at the top moves a node to the top level.
+- Use distinct selected and hover highlights in dropdown menus.
+- Paper and evidence cards show relations with colored borders. Their context menus include unlinking and rebinding. Notices for adding or removing papers and for sources that cannot be opened disappear after five seconds.
